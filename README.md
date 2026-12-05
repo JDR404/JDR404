@@ -6,9 +6,8 @@ Estudiante de Ingeniería de Sistemas y desarrollador. Construyo aplicaciones we
 
 - **[SyncroApp](https://syncroapp.dev)**: plataforma multi-tenant (CRM, pedidos y domicilios, gastos) para negocios y agencias de LATAM. FastAPI + PostgreSQL.
 - **[SyncroUmbral](https://github.com/JDR404/syncroumbral)**: tu móvil Android como llave de presencia del PC con Windows (bloqueo/desbloqueo, archivos, notificaciones). Rust + Slint, sin nube.
-- **[Launcher minimalista](https://github.com/JDR404/syncroapp-launcher)**: launcher para Android con reloj tipográfico, sin rastreadores ni permiso de internet. Kotlin + Jetpack Compose.
-- **[OpenDash](https://github.com/JDR404/opendash)**: dashboard profesional interactivo para cualquier profesión. Next.js 14 + FastAPI + PostgreSQL.
-- **[Informe de práctica profesional](https://github.com/JDR404/informe-practica-skyedition)**: mini-CRM a la medida para Sky Edition (UNIMINUTO 2026).
+- **[MandoPC](https://github.com/JDR404/MandoPC)**: controla un PC con Windows desde Android por la red local (ratón, teclado, pantalla en vivo). PC en Rust + Slint; app en Kotlin + Jetpack Compose.
+- **[OptimizaPC](https://github.com/JDR404/OptimizaPC)**: herramienta para Windows que mide el rendimiento, limpia, optimiza y desinstala. PowerShell + WPF.
 
 ## Tecnologías
 
